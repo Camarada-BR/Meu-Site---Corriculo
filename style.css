@@ -24,8 +24,38 @@ body{
     color: var(--cor-texto);
     background-color: var(--cor-quaternaria);
     text-align: center;
-    font-size: clamp(1.5rem, calc(7vw + 1rem), 1rem);
     padding: 25px;
+
+}
+#theme-switcher {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 10%;
+    background-color: var(--cor-secundaria);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-switcher svg {
+    fill: var(--cor-primaria);
+}
+#theme-switcher svg:last-child {
+    display: none;
+}
+.darkmode #theme-switcher svg:first-child {
+    display: none;
+}
+.darkmode #theme-switcher svg:last-child {
+    display: block;
+}
+
+h1{
+    font-size: clamp(3rem, calc(7vw + 1rem), 1rem);
 }
 
 /*--Barra do Menu--*/
@@ -54,32 +84,47 @@ body{
 }
 main{ 
     display: grid;
-    grid-template-columns: 0.7fr;
+    grid-template-columns: minmax(350px, 0.7fr);
     justify-content: center;
     margin: 1em;
     gap: 20px;
 }
 
 section{
-    padding: 30px;
+    padding: min(1.875em, 10%);
     background-color: var(--cor-quaternaria);
     position: relative;
 }
-.container_a1, .container_a2, .container_a3{
+.container_a1, .container_a2 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+.container_a3{
     display: flex;
     justify-content: center;
     align-items: stretch;
     gap: 20px;
 }
 
+
+.cotatos {
+    display: flex;
+    justify-content: space-evenly;
+}
+
 .box_a1, .box_a2{
-    height: autox;
+    flex: 1 1 0;
+    height: auto;
     width: clamp(300px, 80%, 800px);
     padding: 15px;
     background-color: var(--cor-primaria);
     text-align: center;
+    letter-spacing: 1px;
 }
 .box_a3{
+    flex: 1 1 0;
     height: auto;
     width: clamp(300px, 80%, 800px);
     padding: 30px;
@@ -87,7 +132,6 @@ section{
     text-align: justify;
     letter-spacing: 1px;
 }
-
 
 header{
     font: 20px Arial, Helvetica, sans-serif;  
@@ -107,4 +151,19 @@ article {
 }
 .fa-brands.fa-linkedin.fa-3x, .fa-brands.fa-square-whatsapp.fa-3x, .fa-brands.fa-square-github.fa-3x, .fa-brands.fa-square-instagram.fa-3x, .fa-solid.fa-square-envelope.fa-3x{
     color: var(--cor-secundaria)
+}
+
+@media (max-width: 550px) {
+  /* estilos que vão valer apenas em telas <= 500px */
+    .navbar ul{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .navbar li{
+        flex: 1 1 0;
+        height: auto;
+        border: 1px solid var(--cor-tercearia);
+  }
 }
