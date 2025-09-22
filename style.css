@@ -24,10 +24,12 @@ body{
     color: var(--cor-texto);
     background-color: var(--cor-quaternaria);
     text-align: center;
-    font-size: clamp(1.5rem, calc(7vw + 1rem), 1rem);
     padding: 25px;
 }
 
+h1{
+    font-size: clamp(1.5rem, calc(7vw + 1rem), 3rem);
+}
 /*--Barra do Menu--*/
 .navbar ul{
     font-family: Verdana;
@@ -54,30 +56,41 @@ body{
 }
 main{ 
     display: grid;
-    grid-template-columns: 0.7fr;
+    grid-template-columns: minmax(350px, 0.7fr);
     justify-content: center;
     margin: 1em;
     gap: 20px;
 }
 
 section{
-    padding: 30px;
+    padding: min(1.875em, 5%);
     background-color: var(--cor-quaternaria);
     position: relative;
 }
 .container_a1, .container_a2, .container_a3{
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
-.box_a1, .box_a2, .box_a3{
-    height: 200px;
+.box_a1, .box_a2{
+    flex: 1 1 0;
+    height: auto;
     width: clamp(300px, 80%, 800px);
     padding: 15px;
     background-color: var(--cor-primaria);
     text-align: center;
+}
+.box_a3{
+    flex: 1 1 0;
+    height: auto;
+    width: clamp(300px, 80%, 800px);
+    padding: 30px;
+    background-color: var(--cor-primaria);
+    text-align: justify;
+    letter-spacing: 1px;
 }
 
 header{
@@ -87,4 +100,15 @@ header{
 article {
     font: 18px Arial, Helvetica, sans-serif; 
     text-align: justify;
+}
+
+.icons {
+    text-align: center;
+    color: var(--cor-secundaria);
+}
+.icons a {
+    text-decoration: none;
+}
+.fa-brands.fa-linkedin.fa-3x, .fa-brands.fa-square-whatsapp.fa-3x, .fa-brands.fa-square-github.fa-3x, .fa-brands.fa-square-instagram.fa-3x, .fa-solid.fa-square-envelope.fa-3x{
+    color: var(--cor-secundaria)
 }
