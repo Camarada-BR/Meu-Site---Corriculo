@@ -24,12 +24,10 @@ body{
     color: var(--cor-texto);
     background-color: var(--cor-quaternaria);
     text-align: center;
+    font-size: clamp(1.5rem, calc(7vw + 1rem), 1rem);
     padding: 25px;
 }
 
-h1{
-    font-size: clamp(1.5rem, calc(7vw + 1rem), 3rem);
-}
 /*--Barra do Menu--*/
 .navbar ul{
     font-family: Verdana;
@@ -56,14 +54,14 @@ h1{
 }
 main{ 
     display: grid;
-    grid-template-columns: minmax(350px, 0.7fr);
+    grid-template-columns: 0.7fr;
     justify-content: center;
     margin: 1em;
     gap: 20px;
 }
 
 section{
-    padding: min(1.875em, 5%);
+    padding: 30px;
     background-color: var(--cor-quaternaria);
     position: relative;
 }
@@ -71,20 +69,17 @@ section{
     display: flex;
     justify-content: center;
     align-items: stretch;
-    flex-wrap: wrap;
     gap: 20px;
 }
 
 .box_a1, .box_a2{
-    flex: 1 1 0;
-    height: auto;
+    height: autox;
     width: clamp(300px, 80%, 800px);
     padding: 15px;
     background-color: var(--cor-primaria);
     text-align: center;
 }
 .box_a3{
-    flex: 1 1 0;
     height: auto;
     width: clamp(300px, 80%, 800px);
     padding: 30px;
@@ -92,6 +87,7 @@ section{
     text-align: justify;
     letter-spacing: 1px;
 }
+
 
 header{
     font: 20px Arial, Helvetica, sans-serif;  
