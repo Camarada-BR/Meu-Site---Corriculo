@@ -25,8 +25,8 @@ body{
     background-color: var(--cor-quaternaria);
     text-align: center;
     padding: 25px;
-
 }
+
 #theme-switcher {
     height: 50px;
     width: 50px;
@@ -93,21 +93,21 @@ main{
 section{
     padding: min(1.875em, 10%);
     background-color: var(--cor-quaternaria);
-    position: relative;
 }
 .container_a1, .container_a2 {
     display: flex;
     justify-content: center;
     align-items: stretch;
     gap: 20px;
+    flex-wrap: wrap;
 }
 .container_a3{
     display: flex;
     justify-content: center;
     align-items: stretch;
     gap: 20px;
+    flex-wrap: wrap;
 }
-
 
 .cotatos {
     display: flex;
@@ -151,6 +151,14 @@ article {
 }
 .fa-brands.fa-linkedin.fa-3x, .fa-brands.fa-square-whatsapp.fa-3x, .fa-brands.fa-square-github.fa-3x, .fa-brands.fa-square-instagram.fa-3x, .fa-solid.fa-square-envelope.fa-3x{
     color: var(--cor-secundaria)
+}
+
+footer {
+    font-family: Verdana;
+    color: var(--cor-texto);
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    padding: 25px;
 }
 
 @media (max-width: 550px) {
