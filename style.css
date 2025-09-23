@@ -129,7 +129,25 @@ section{
     width: clamp(300px, 80%, 800px);
     padding: 30px;
     background-color: var(--cor-primaria);
-    text-align: justify;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+.container_a4{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box_a4{
+    flex: 1 1 0;
+    height: auto;
+    width: clamp(300px, 80%, 800px);
+    padding: 30px;
+    background-color: var(--cor-primaria);
+    text-align: left;
     letter-spacing: 1px;
 }
 
